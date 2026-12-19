@@ -2,25 +2,31 @@
 <h3 align="center">Junior Fullstack Developer</h3>
 <img align="right" alt="Coding" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=wyaaattt&label=Profile%20views&color=0e75b6&style=flat" alt="wyaaattt" /> </p>
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=wyaaattt&label=Profile%20views&color=0e75b6&style=flat" alt="wyaaattt" />
+</p>
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+- 🌱 I'm currently learning **Next.js, Slim & Nuxt.js**
 
-- 🌱 I’m currently learning **Next js & slim, Nuxt Js**
+- 💬 Ask me about **Node, Java, PHP Laravel**
 
-- 💬 Ask me about **Node, Java, PHP Laravel **
+- 📫 How to reach me: <a href="mailto:juliuussyb69@gmail.com">juliuussyb69@gmail.com</a>
 
-- 📫 How to reach me **juliuussyb69@gmail.com**
+- <a href="https://www.cake.me/s--AMGT7bIv6tnibnzg4NO-5g--/gultom-julius" target="_blank" rel="noreferrer">📄 Know about my experiences</a>
 
-- <a href="https://www.cake.me/s--AMGT7bIv6tnibnzg4NO-5g--/gultom-julius](https://www.cake.me/s--AMGT7bIv6tnibnzg4NO-5g--/gultom-julius">📄 Know about my experiences</a>
-
-- <a href="https://julius-gilt.vercel.app">My Portfolio </a>
+- <a href="https://julius-gilt.vercel.app" target="_blank" rel="noreferrer">🌐 My Portfolio</a>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/gultom-julius-616571287/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/gultom-julius-616571287/" height="30" width="40" /></a>
-<a href="https://instagram.com/juliuuss_69" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="juliuuss_69" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/juliuuss" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="juliuuss" height="30" width="40" /></a>
+  <a href="https://www.linkedin.com/in/gultom-julius-616571287/" target="_blank" rel="noreferrer">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
+  </a>
+  <a href="https://instagram.com/juliuuss_69" target="_blank" rel="noreferrer">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
+  </a>
+  <a href="https://leetcode.com/u/juliuuss/" target="_blank" rel="noreferrer">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40" />
+  </a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
@@ -50,7 +56,7 @@
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
   </a>
   <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="nextjs" width="40" height="40"/>
   </a>
   <a href="https://nodejs.org" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
@@ -66,8 +72,11 @@
   </a>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=wyaaattt&show_icons=true&locale=en&layout=compact" alt="wyaaattt" /></p>
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=wyaaattt&show_icons=true&locale=en&layout=compact" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=wyaaattt&show_icons=true&locale=en" alt="GitHub stats" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=wyaaattt&show_icons=true&locale=en" alt="wyaaattt" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=wyaaattt&" alt="wyaaattt" /></p>
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=wyaaattt" alt="GitHub streak" />
+</p>
