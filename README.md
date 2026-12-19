@@ -12,9 +12,9 @@
 
 - 📫 How to reach me **juliuussyb69@gmail.com**
 
-- 📄 Know about my experiences [https://www.cake.me/s--AMGT7bIv6tnibnzg4NO-5g--/gultom-julius](https://www.cake.me/s--AMGT7bIv6tnibnzg4NO-5g--/gultom-julius)
+- <a href="https://www.cake.me/s--AMGT7bIv6tnibnzg4NO-5g--/gultom-julius](https://www.cake.me/s--AMGT7bIv6tnibnzg4NO-5g--/gultom-julius">📄 Know about my experiences</a>
 
-- My Portfolio <a href="https://julius-gilt.vercel.app">Julius</a>
+- <a href="https://julius-gilt.vercel.app">My Portfolio </a>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
