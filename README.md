@@ -6,7 +6,7 @@
   <img src="https://komarev.com/ghpvc/?username=wyaaattt&label=Profile%20views&color=0e75b6&style=flat" alt="wyaaattt" />
 </p>
 
-- 🌱 I'm currently learning **Next.js, Slim & Nuxt.js**
+- 📖 I am currently an undergraduate student majoring in Computer Science at Universitas Teknologi Bandung.
 
 - 💬 Ask me about **Node, Java, PHP Laravel**
 
