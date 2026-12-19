@@ -6,15 +6,15 @@
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-- 🔭 I'm currently interning at Sobat Teknologi [Shirvano](https://www.shirvano.co.id/en)
-
 - 🌱 I’m currently learning **Next js & slim, Nuxt Js**
 
-- 💬 Ask me about **React js, Laravel**
+- 💬 Ask me about **Node, Java, PHP Laravel **
 
 - 📫 How to reach me **juliuussyb69@gmail.com**
 
 - 📄 Know about my experiences [https://www.cake.me/s--AMGT7bIv6tnibnzg4NO-5g--/gultom-julius](https://www.cake.me/s--AMGT7bIv6tnibnzg4NO-5g--/gultom-julius)
+
+- My Portfolio [https://julius-gilt.vercel.app]
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
